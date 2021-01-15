@@ -13,4 +13,4 @@ My Dream Road Trips:
 1.Jaipur
 1.Ooti
 1.Manali
-[Gokarna](https://github.com/JinSakai079/Demo-1.git)
+[Gokarna](https://github.com/JinSakai079/Demo-1/blob/main/925039015s.jpg?raw=true)
