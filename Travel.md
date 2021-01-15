@@ -9,8 +9,14 @@ My Dream Road Trips:
 * Jaipur
 * Ooti
 * Manali
+
 1.Leh
 1.Jaipur
 1.Ooti
 1.Manali
-[Gokarna](https://github.com/JinSakai079/Demo-1/blob/main/925039015s.jpg?raw=true)
+![Gokarna](https://github.com/JinSakai079/Demo-1/blob/main/925039015s.jpg)
+
+|Sl.no|Place|Day|
+|-----|-----|---|
+|1|Leh|Sunday|
+|2|Manali|Tuesday|
